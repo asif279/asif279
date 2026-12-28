@@ -12,9 +12,3 @@ I'm from North South University, Bangladesh. I'm interested in cloud security an
 **Languages and tools:** JavaScript · React · HTML · CSS
 
 **Currently learning:** AWS · Azure · Terraform · Python
-
-**Selected projects**
-
-- [doctor-portals](https://github.com/asif279/doctor-portals): web app built with React
-- [Rest-Country](https://github.com/asif279/Rest-Country): web app built with React
-- [TaskOperation](https://github.com/asif279/TaskOperation): web app built with React and Vite
