@@ -1,8 +1,8 @@
 <img src="./assets/header.svg" alt="Asif Mahmud. Cloud security and trustworthy AI. North South University." width="100%">
 
-I'm Asif, from North South University, Bangladesh. I started out building web apps, and I'm now moving into research on how to make cloud and AI systems more secure and dependable.
+I'm Asif, from North South University, Bangladesh. I'm preparing for research in cloud security and trustworthy AI. I'm interested in how organisations can keep their cloud systems secure and use AI in ways people can rely on.
 
-### Interests
+### Research interests
 
 <p align="center">
   <img src="./assets/cloud.svg" alt="Cloud security: protecting data and access across cloud platforms" width="49%">
@@ -11,6 +11,12 @@ I'm Asif, from North South University, Bangladesh. I started out building web ap
   <img src="./assets/grc.svg" alt="Governance, risk and compliance: linking technical security to the standards people follow" width="49%">
 </p>
 
-### Toolbox
+### Currently studying
 
-<img src="./assets/toolbox.svg" alt="I build with JavaScript, React, HTML and CSS. I'm learning AWS, Azure, Terraform and Python." width="100%">
+<img src="./assets/studying.svg" alt="Frameworks: NIST Zero Trust, ISO 27001, SOC 2. Cloud: AWS, Azure. Tools: Terraform, Python, GitHub Actions." width="100%">
+
+### On my reading list
+
+- [NIST SP 800-207: Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final)
+- [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model)
+- [CSA Cloud Controls Matrix](https://cloudsecurityalliance.org/research/cloud-controls-matrix/)
